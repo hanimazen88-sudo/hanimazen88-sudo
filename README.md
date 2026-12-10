@@ -1,21 +1,19 @@
-# Hi 👋, I'm Hani Mazen
+Hi 👋, I'm Hani Mazen
+Full Stack Developer | PHP Laravel | React.js | BSc Computer Science @ UoPeople
 
-### Full Stack Developer | React + Node.js | BSc Computer Science @ University of the People
+I build real full-stack web apps - from pharmacy management systems to e-commerce stores. I focus on clean code, real business logic, and products people actually use.
 
-I build full-stack web apps from idea to production. I love picking up tickets in a real codebase, shipping clean PRs, and learning from code reviews.
+Currently:
+🎓 BSc Computer Science @ University of the People
+💻 Diploma in Web Design & Development
+🌱 Learning: Advanced React, Node.js, Testing
 
-**Currently:**
-- 🎓 BSc Computer Science @ UoPeople
-- 💻 Diploma in Web Design & Development
-- 🌱 Learning: Advanced React, Node.js, Testing
+Tech Stack: PHP | Laravel | MySQL | React.js | JavaScript | Node.js | HTML5 | CSS3 | Bootstrap | Git
 
-**Tech I use:**
-`React.js` `JavaScript` `Node.js` `PHP` `Laravel` `MySQL` `HTML5` `CSS3` `Git`
+Featured Projects:
+🏥 Pharmacy Management System - PHP / MySQL - Inventory, Sales, Invoices
+🛒 E-Commerce Clothing Store - Laravel / MySQL - Cart, Checkout, Admin Panel
+🔍 Product Search Dashboard - React.js + REST API
 
-**Featured Projects:**
-- 🏥 Pharmacy Management System - Full Stack, PHP / MySQL
-- 🛒 E-Commerce Clothing Store - Laravel / MySQL
-- 🔍 Product Search Dashboard - React.js + REST API
-
-📫 Reach me: hanimazen88@gmail.com
-🔗 LinkedIn: linkedin.com/in/hani-mazen-704a1a374
+📫 hanimazen88@gmail.com
+🔗 linkedin.com/in/hani-mazen-704a1a374
